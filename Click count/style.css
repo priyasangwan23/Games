@@ -1,0 +1,130 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, rgb(57, 79, 226), rgb(143, 31, 199));
+}
+
+.container {
+  background: white;
+  padding: 2rem;
+  border-radius: 20px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+  color: #4e54c8;
+  font-size: 1.8rem;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: grey;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+
+.score-section {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.score-box {
+  background: linear-gradient(135deg, rgb(57, 79, 226), rgb(143, 31, 199));
+  color: white;
+  border-radius: 12px;
+  width: 45%;
+  padding: 10px 0;
+}
+
+.score-box h2 {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.score {
+  font-size: 1.6rem;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+
+.timer-section {
+  margin-bottom: 1.5rem;
+}
+
+.timer-section h2 {
+  font-size: 1rem;
+  color: #333;
+}
+
+.timer {
+  font-size: 1.8rem;
+  color: #4e54c8;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+
+.button-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  
+}
+
+
+.click-btn {
+  background-color: rgb(170, 170, 170);
+  color:white;
+}
+
+
+.start-btn {
+  background: linear-gradient(135deg, rgb(57, 79, 226), rgb(143, 31, 199));
+  color: white;
+}
+
+.start-btn:hover {
+  opacity: 0.9;
+}
+
+.reset-btn {
+  background-color: #ff6b6b;
+  color: white;
+}
+
+.reset-btn:hover {
+  opacity: 0.9;
+}
+
+
+.status-message {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #333;
+}

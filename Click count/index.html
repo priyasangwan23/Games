@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Click Counter Game</h1>
+        <p class="subtitle">Click as fast as you can!</p>
+        <h4 id="username">Welcome</h3>
+        <!-- score display section-->
+         <div class="score-section">
+            <div class="score-box">
+                <h2>Current Score</h2>
+                <div id="currentScore" class="score">0</div>
+            </div>
+            <div class="score-box">
+                <h2>High score</h2>
+                <div id="highScore" class="score">0</div>
+            </div>
+         </div>
+
+         <!--timer display -->
+         <div class="timer-section">
+            <h2>Time Remaining</h2>
+            <div id="timer" class="timer">10</div>
+         </div>
+         <button id="pauseButton" class="pause-btn" style="font-size: 12px;">▶️Pause Game</button>
+         <button id="resumeButton" class="resume-btn" style="font-size: 12px;">⏸️Resume Game</button>  
+
+         <!-- game buttons -->
+         <div class="button-section">
+            <button id="clickButton" class="click-btn" disabled >
+                Click Me!
+            </button>
+            <button id="startButton" class="start-btn" >
+                Start Game
+            </button>
+            <button id="resetButton" class="reset-btn">
+                Reset High Score
+            </button>
+         </div>
+         <!-- game status message-->
+          <div id="statusMessage" class="status-message">
+            Click "Start Game" to begin!
+          </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
